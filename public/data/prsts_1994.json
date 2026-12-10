@@ -145,8 +145,8 @@
     "year": 1994,
     "number": 3,
     "title": "Note",
-    "date": null,
-    "meeting_number": null,
+    "date": "1994-01-10",
+    "meeting_number": 3,
     "agenda_items": [],
     "agenda_item_numbers": [
       "[118]"
@@ -204,7 +204,7 @@
     "year": 1994,
     "number": 4,
     "title": "Statement [on the Situation in Afghanistan]",
-    "date": null,
+    "date": "1994-01-24",
     "meeting_number": null,
     "agenda_items": [
       "The situation in Afghanistan."
@@ -280,7 +280,7 @@
     "year": 1994,
     "number": 5,
     "title": "Statement [on the Situation in the Middle East]",
-    "date": null,
+    "date": "1994-01-28",
     "meeting_number": null,
     "agenda_items": [
       "The situation in the Middle East."
@@ -1258,7 +1258,7 @@
     "year": 1994,
     "number": 18,
     "title": "Note",
-    "date": null,
+    "date": "1994-04-18",
     "meeting_number": null,
     "agenda_items": [],
     "agenda_item_numbers": [
@@ -1856,7 +1856,7 @@
     "year": 1994,
     "number": 24,
     "title": "Note",
-    "date": null,
+    "date": "1994-05-11",
     "meeting_number": null,
     "agenda_items": [],
     "agenda_item_numbers": [
@@ -2062,7 +2062,7 @@
     "year": 1994,
     "number": 27,
     "title": "Note",
-    "date": null,
+    "date": "1994-05-26",
     "meeting_number": null,
     "agenda_items": [
       "The situation in the Middle East."
@@ -2119,7 +2119,7 @@
     "year": 1994,
     "number": 28,
     "title": "Statement [on the Democratic People's Republic of Korea's Discharge Operations at the Nuclear Reactor]",
-    "date": null,
+    "date": "1994-05-30",
     "meeting_number": null,
     "agenda_items": [
       "Note by the Secretary-General transmitting a letter dated 27 May 1994 from the Director General of the International Atomic Energy Agency (IAEA) addressed to the Secretary-General (S/1994/631)."
@@ -2201,7 +2201,7 @@
     "year": 1994,
     "number": 29,
     "title": "Statement [on Cessation of Hostilities in Bosnia and Herzegovina]",
-    "date": null,
+    "date": "1994-06-01",
     "meeting_number": null,
     "agenda_items": [
       "The situation in the Republic of Bosnia and Herzegovina."
@@ -2808,7 +2808,7 @@
     "year": 1994,
     "number": 37,
     "title": "Statement [on the Item Entitled \"the Situation in the Middle East\"]",
-    "date": null,
+    "date": "1994-07-28",
     "meeting_number": null,
     "agenda_items": [
       "The situation in the Middle East."
@@ -3001,7 +3001,7 @@
     "year": 1994,
     "number": 40,
     "title": "Statement [Condemning Terrorist Attacks in Buenos Aires and London]",
-    "date": null,
+    "date": "1994-07-29",
     "meeting_number": null,
     "agenda_items": [],
     "agenda_item_numbers": [
@@ -3067,7 +3067,7 @@
     "year": 1994,
     "number": 41,
     "title": "Note",
-    "date": null,
+    "date": "1994-08-05",
     "meeting_number": null,
     "agenda_items": [],
     "agenda_item_numbers": [
@@ -3621,7 +3621,7 @@
     "year": 1994,
     "number": 49,
     "title": "Statement [on the Question Concerning Haiti]",
-    "date": null,
+    "date": "1994-08-30",
     "meeting_number": null,
     "agenda_items": [],
     "agenda_item_numbers": [
@@ -4432,7 +4432,7 @@
     "year": 1994,
     "number": 61,
     "title": "Statement [on the Item Entitled \"the Situation in Mozambique]",
-    "date": null,
+    "date": "1994-10-21",
     "meeting_number": 3444,
     "agenda_items": [
       "The situation in Mozambique."
@@ -5252,7 +5252,7 @@
     "year": 1994,
     "number": 72,
     "title": "Statement [on Renewal of the Mandate of Undof]",
-    "date": null,
+    "date": "1994-11-29",
     "meeting_number": null,
     "agenda_items": [
       "The situation in the Middle East."
@@ -5559,7 +5559,7 @@
     "year": 1994,
     "number": 76,
     "title": "Note",
-    "date": null,
+    "date": "1994-11-30",
     "meeting_number": null,
     "agenda_items": [],
     "agenda_item_numbers": [
